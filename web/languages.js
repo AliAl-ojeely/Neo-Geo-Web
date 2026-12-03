@@ -30,9 +30,9 @@
       footer_links: { en: "Quick links", ar: "روابط سريعة" },
       download_assets: { en: "Download Assets", ar: "تنزيل الأصول" },
       assets_short: { en: "Assets", ar: "الأصول" },
-      assets_pending: {
-        en: "The download link for preview images and other assets has not been added yet.",
-        ar: "لم يُضف رابط تنزيل صور المعاينة والأصول الأخرى بعد."
+      assets_download_hint: {
+        en: "Download game preview images (requires internet).",
+        ar: "تنزيل صور معاينة الألعاب (يتطلب اتصالًا بالإنترنت)."
       },
       search_short: { en: "Search games…", ar: "ابحث عن لعبة…" },
       filter_all: { en: "All", ar: "الكل" },

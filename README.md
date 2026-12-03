@@ -82,7 +82,7 @@ The official project version is **0.1.5.1**. **Arcade Renaissance v2.5** identif
 
 ### Premium Arcade Homepage
 
-Arcade Renaissance v2.5 adapts the library to desktop, tablet, and mobile layouts. The featured-game carousel uses cinematic transitions and respects reduced-motion preferences. **Download Assets** is available in the navigation and shows an availability notice while the download link is pending.
+Arcade Renaissance v2.5 adapts the library to desktop, tablet, and mobile layouts. The featured-game carousel uses cinematic transitions and respects reduced-motion preferences. [**Download Assets (PREVIEWS)**](https://drive.google.com/uc?export=download&id=1avaXJEF1TbgGBvr1Gu9GDiJJ4AbOeROo) in the navigation requests the game preview archive from Google Drive directly (internet required). Extract the archive and select the PREVIEWS folder in Local Library Manager. The archive contains preview images only, not ROMs or BIOS files. Google Drive may require additional download confirmation.
 
 ### Mobile Landscape Gaming
 

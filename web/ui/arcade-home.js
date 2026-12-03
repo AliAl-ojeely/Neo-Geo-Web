@@ -236,9 +236,6 @@
 
   function mount(callbacks) {
     controls = callbacks;
-    byId('arcade-download').addEventListener('click', () => {
-      root.NGDialog.alert(t('arcade.assets_pending'), t('arcade.download_assets'));
-    });
     const select = byId('arcade-series');
     const seriesLinks = byId('arcade-series-links');
     for (const group of series) {

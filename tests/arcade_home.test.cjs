@@ -38,3 +38,15 @@ test('homepage keeps rendering and library contracts with isolated design assets
   assert.match(read('web/ui/arcade-renaissance.css'), /aspect-ratio:\s*4\s*\/\s*3/);
   assert.match(read('web/ui/arcade-renaissance.css'), /prefers-reduced-motion: reduce/);
 });
+
+test('Download Assets uses a direct preview download link instead of the pending dialog', () => {
+  const home = read('web/index.html');
+  const link = home.match(/<a\s+id="arcade-download"[^>]*>/)?.[0];
+  assert.ok(link);
+  assert.ok(link.includes('href="https://drive.google.com/uc?export=download&amp;id=1avaXJEF1TbgGBvr1Gu9GDiJJ4AbOeROo"'));
+  assert.ok(link.includes('target="_blank"'));
+  assert.ok(link.includes('rel="noopener noreferrer"'));
+  assert.ok(link.includes('arcade.assets_download_hint'));
+  assert.doesNotMatch(link, /aria-haspopup/);
+  assert.doesNotMatch(read('web/ui/arcade-home.js'), /arcade\.assets_pending/);
+});
